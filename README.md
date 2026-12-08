@@ -1,6 +1,6 @@
 # Guandan AI
 
-[![Tests](https://github.com/welkin03/guandan-ai/actions/workflows/tests.yml/badge.svg)](https://github.com/welkin03/guandan-ai/actions/workflows/tests.yml)
+[![Tests](https://github.com/chenethan303/guandan-ai/actions/workflows/tests.yml/badge.svg)](https://github.com/chenethan303/guandan-ai/actions/workflows/tests.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 Guandan AI is a compact, testable Python rules engine and heuristic AI starter
@@ -64,7 +64,7 @@ Guandan AI currently requires Python 3.11 or newer and has no runtime
 dependencies.
 
 ```bash
-git clone https://github.com/welkin03/guandan-ai.git
+git clone https://github.com/chenethan303/guandan-ai.git
 cd guandan-ai
 python -m unittest discover -s tests -v
 python tools/play_demo.py --seed 21
