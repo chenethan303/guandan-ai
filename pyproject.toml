@@ -9,7 +9,7 @@ description = "A compact Guandan rules engine and heuristic AI research starter 
 readme = "README.md"
 requires-python = ">=3.11"
 license = { file = "LICENSE" }
-authors = [{ name = "welkin03" }]
+authors = [{ name = "chenethan303" }]
 keywords = ["guandan", "card-game", "game-ai", "imperfect-information", "python"]
 classifiers = [
   "Development Status :: 3 - Alpha",
